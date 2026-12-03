@@ -5,19 +5,30 @@
    
 }
 body{
-    background: linear-gradient(#c3cfe9 15%, #e2bff0 100%);
+    background: linear-gradient(#008b35 15%, #2bff00 100%);
+    font-family: "Pixelify Sans";
 }
 
 #titulo{
-    color: blueviolet;
+    color: rgb(255, 255, 255);
+    font-size: 48px;
 }
 
 .texto{
     color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
 }
 
 footer{
-    background: linear-gradient(#721d8c 15%, #083469 100%);
+    background: linear-gradient(#007419 15%, #cce200 100%);
     color:  rgb(53, 229, 252);
     padding: 16px 0;
+}
+
+img{
+    display: block;
+    margin: 0 auto;
 }

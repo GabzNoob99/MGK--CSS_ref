@@ -2,33 +2,40 @@
 *{
     margin: 0;
     padding: 0;
-   
 }
+
 body{
     background: linear-gradient(#008b35 15%, #2bff00 100%);
-    font-family: "Pixelify Sans";
+    font-family: "Poppins", sans-serif;
 }
 
 #titulo{
     color: rgb(255, 255, 255);
     font-size: 48px;
+    text-align: center;
 }
 
 .texto{
     color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    display: block;
+    margin: 20px;
+    padding: 15px;
+    line-height: 1.6;
 }
 
+
 footer{
-    background: linear-gradient(#007419 15%, #cce200 100%);
-    color:  rgb(53, 229, 252);
+    background: linear-gradient(#007419 15%, #004d20 100%);
+    color: white;
     padding: 16px 0;
+    text-align: center;
+    margin-top: 20px;
 }
 
 img{
     display: block;
-    margin: 0 auto;
+    margin: 20px auto;
+    max-width: 80%;
+    height: auto;
+    border-radius: 8px;
 }

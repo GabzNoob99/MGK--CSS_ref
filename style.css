@@ -39,3 +39,14 @@ img{
     height: auto;
     border-radius: 8px;
 }
+
+form button{
+    background: linear-gradient(#008b35,#007419);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input:focus, textarea:focus{
+    outline-color: #004d20;
+}
